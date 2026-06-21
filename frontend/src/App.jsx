@@ -17,7 +17,7 @@ function App() {
       setLoading(true);
 
       const response = await axios.post(
-        "http://localhost:5000/generate",
+        "https://ai-email-reply-generator-apk2.onrender.com/generate",
         {
           email,
           tone,
